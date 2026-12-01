@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actor Hub - Mario</title>
+    <link rel="stylesheet" href="stylesheets/style.css">
+    <script src="scripts/home.js" defer></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Flamenco:wght@300;400&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Trade+Winds&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <header>
+        <div class="home-button">
+            <a href="/" class="home-btn">MARIO</a>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#" class="contact-btn">GET IN TOUCH</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+             <video autoplay loop muted playsinline aria-hidden="true" class="hero-bg-video">
+                <source src="videos/showreel-hero-bg.webm" type="video/webm">
+                <source src="videos/showreel-hero-bg.mp4" type="video/mp4">
+            </video>
+            <div class="hero-titles">
+                <h1 class="hero-h1">
+                    <svg>
+                        <text x="0" y="46">MARIO LOPEZ</text>
+                    </svg>
+                    <svg>
+                        <text x="0" y="46">FERNANDEZ</text>
+                    </svg>
+                </h1>
+            </div>
+
+            <img
+                src="images/Mario-headshot1-no-bg.webp"
+                alt=""
+                class="hero-portrait"
+                aria-hidden="true"
+            >
+
+            <div class="hero-titles hero-titles--outline" aria-hidden="true">
+                <div class="hero-h1">
+                    <svg>
+                        <text x="0" y="46">MARIO LOPEZ</text>
+                    </svg>
+                    <svg>
+                        <text x="0" y="46">FERNANDEZ</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <div class="info-card">
+                <!-- Panel 1: Profile -->
+                <div id="panel-profile" class="tab-panel" role="tabpanel">
+                    <div class="panel-text">
+                        <h2>MARIO LOPEZ FERNANDEZ</h2>
+                        <p>Actor biography goes here.</p>
+                    </div>
+                    <div class="panel-media">
+                        <img src="images/GITM Flyer - PNG FOR REELS.webp" alt="Mario Lopez Fernandez">
+                    </div>
+                </div>
+
+                <!-- Panel 2: Upcoming -->
+                <div id="panel-upcoming" class="tab-panel" role="tabpanel" hidden>
+                    <div class="panel-text">
+                        <h2>UPCOMING SHOWS</h2>
+                        <p>Upcoming dates and tour details go here.</p>
+                    </div>
+                </div>
+
+                <!-- Panel 3: Credits -->
+                <div id="panel-credits" class="tab-panel" role="tabpanel" hidden>
+                    <div class="panel-text">
+                        <h2>CREDITS</h2>
+                        <p>Film, television, and stage credits go here.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Tab Navigation -->
+            <nav class="tab-list" role="tablist">
+                <button class="tab-btn" role="tab" aria-selected="true" data-target="panel-profile">PROFILE</button>
+                <button class="tab-btn" role="tab" aria-selected="false" data-target="panel-upcoming">UPCOMING</button>
+                <button class="tab-btn" role="tab" aria-selected="false" data-target="panel-credits">CREDITS</button>
+            </nav>
+        </section>
+    </main>
+    <footer></footer>
+</body>
+</html>
